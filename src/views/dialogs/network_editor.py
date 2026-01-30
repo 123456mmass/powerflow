@@ -4,7 +4,7 @@ from typing import Optional, Callable
 from PyQt6.QtWidgets import (
     QDialog, QVBoxLayout, QHBoxLayout, QSplitter,
     QTreeWidget, QTreeWidgetItem, QStackedWidget,
-    QPushButton, QLabel, QMessageBox
+    QPushButton, QLabel, QMessageBox, QWidget
 )
 from PyQt6.QtCore import Qt, pyqtSignal
 
