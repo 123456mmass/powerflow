@@ -127,7 +127,8 @@ class BusEditor(QWidget):
         self._bus_idx = bus_idx
         self._title_label.setText(f"Edit Bus {bus_idx}")
         
-        self._name_edit.setText(bus_data.get('name', ''))
+        name_value = bus_data.get('name', '')
+        self._name_edit.setText('' if name_value is None else str(name_value))
         
         # Set bus type based on what's in the network
         bus_type = bus_data.get('type', 'pq')
